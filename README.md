@@ -84,8 +84,4 @@ python3 pilot_true.py
 
 Never commit a real API key or datapack ID; both are injected via the
 environment. No credentials or personal data are included in this repository.
-License: to be confirmed by the author before publication. Recommendation:
-MIT (permissive, matches the hackathon/demo intent and Meko's Apache-2.0
-ecosystem expectations for sample code; Apache-2.0 is the alternative if an
-explicit patent grant is wanted). No LICENSE file is included until the
-author confirms.
+License: MIT (confirmed by the author; see the LICENSE file in the repository root).
